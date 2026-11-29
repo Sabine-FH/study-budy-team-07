@@ -36,10 +36,12 @@ Ein Team könnte zum Beispiel allen Studierenden jeden Morgen eine E-Mail mit �
 7. Erinnerungen werden automatisch versendet, ohne dass jemand sie manuell auslösen muss. *(klärt: Was heißt „versenden können“?)*
 
 #### Kurzer Check nach INVEST
+- **Independent** Die Story ist weitgehend eigenständig, braucht aber die Fristdaten aus der Übersicht (SR-011).
+- **Negotiable:** Die Zielwerte (72 h / 24 h) sind Beispielwerte und noch mit den Studierenden abzustimmen.
+- **Estimable:** Durch die Akzeptanzkriterien ist der Umfang klar genug, um den Aufwand zu schätzen.
 - **Valuable:** Studierende versäumen weniger Abgaben.
 - **Small:** Die Story betrifft nur Erinnerungen an Abgabefristen, nicht alle Benachrichtigungen.
 - **Testable:** Jedes Akzeptanzkriterium lässt sich mit Ja oder Nein prüfen.
-- **Negotiable:** Die Zielwerte (72 h / 24 h) sind Beispielwerte und noch mit den Studierenden abzustimmen.
 
    
 ## 3. Reflexion
