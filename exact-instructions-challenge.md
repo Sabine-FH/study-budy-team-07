@@ -5,9 +5,11 @@
 ### Missverständnis 3  
 
 ## 2. Transfer zum Study Buddy  
-### Ausgewählte Anforderung  
+#### Ausgewählte Anforderung  
 **SR-002 – Personalisierte Erinnerungen**  
-> „Das System soll personalisierte Erinnerungen an Studierende versenden können.“  
+
+> „Das System soll personalisierte Erinnerungen an Studierende versenden können.“
+
 (Quelle: Mission 3, final-requirements REQ-003b)
 
 In unserem Katalog steht SR-002 noch als Entwurf: Die Funktion selbst ist klar, die Details sind aber offen (05_Entscheidungen/entscheidungen.md, E-006). Genau diese offenen Details machen sie missverständlich.  
@@ -31,7 +33,7 @@ Ein Team könnte zum Beispiel allen Studierenden jeden Morgen eine E-Mail mit �
 2. Studierende können den Zeitpunkt der Erinnerung (z. B. 1, 3 oder 7 Tage vorher) und den Kanal selbst wählen. *(klärt: Was heißt „personalisiert“? Über welchen Kanal?)*
 3. Jede Erinnerung nennt die Lehrveranstaltung, den Titel der Abgabe sowie Fälligkeitsdatum und Uhrzeit. *(klärt: Was steht in der Erinnerung?)*
 4. Für bereits abgegebene Aufgaben wird keine Erinnerung mehr versendet. *(klärt: Wie oft?)*
-5. Erinnerungen können jederzeit deaktiviert werden *(passt zu UR-008: Studierende entscheiden selbst über Benachrichtigungen)*
+5. Erinnerungen können jederzeit deaktiviert werden.*(passt zu UR-008: Studierende entscheiden selbst über Benachrichtigungen)*
 6. Wird eine Frist geändert, richtet sich die Erinnerung nach dem neuen Termin. *(klärt: Was passiert, wenn sich eine Frist ändert?)*
 7. Erinnerungen werden automatisch versendet, ohne dass jemand sie manuell auslösen muss. *(klärt: Was heißt „versenden können“?)*
 
