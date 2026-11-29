@@ -22,3 +22,6 @@ Wie der Vater im Video würde ein Entwicklungsteam genau das umsetzen, was daste
 - **Was heißt „versenden können“?** Ist die Anforderung schon erfüllt, wenn die Funktion existiert, aber nie automatisch eine Erinnerung verschickt?
 
 Ein Team könnte zum Beispiel allen Studierenden jeden Morgen eine E-Mail mit  „Hallo, du hast Abgaben!“ schicken und die Anforderung als erfüllt ansehen. Technisch korrekt, aber am Bedarf vorbei.
+
+## 3. Reflexion
+Die Übung hat gezeigt, dass eine Anweisung für die Person, die sie gibt, vielleicht selbstverständlich erscheint, von einer anderen Person aber ganz anders verstanden werden kann. Deshalb müssen Anforderungen so formuliert sein, dass eindeutig erkennbar ist, was das System tun soll, wann es etwas tun soll und welches Ergebnis erwartet wird. Auch beim Study Buddy ist das wichtig, damit das Entwicklungsteam nicht selbst entscheiden muss, wie eine Anforderung gemeint ist, sondern die gewünschte Funktion so umsetzen kann, wie sie tatsächlich gedacht ist.
