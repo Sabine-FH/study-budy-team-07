@@ -1,8 +1,29 @@
 # Exact Instructions Challenge  
 ## 1. Drei Missverständnisse aus dem Video  
-### Missverständnis 1
-### Missverständnis 2
-### Missverständnis 3  
+
+#### Missverständnis 1: Mehrdeutiger Pronomenbezug („it“) & fehlender Zwischenschritt (00:50 – 01:06)
+* **Ursprüngliche Anweisung:** *„Take one piece of bread, spread it around with the butter knife.“* (Nimm ein Buttermesser und etwas Erdnussbutter. Nimm eine Scheibe Brot und verteile es/sie mit dem Buttermesser.)
+* **Unerwartete Ausführung:** Der Vater bezieht das Pronomen „it“ nicht auf die Erdnussbutter, sondern auf die Brotscheibe selbst – und schiebt diese mit der Messerklinge auf der Arbeitsfläche hin und her.
+* **Fehlende Information / Stillschweigende Annahme:** 
+  * **Mehrdeutige Referenz („it“):** Grammatikalisch bezog sich „it“ auf das zuletzt genannte Objekt (*„one piece of bread“*) statt auf die Erdnussbutter.
+  * **Fehlende Vorbedingungen:** Es wurde stillschweigend vorausgesetzt, dass der Erdnussbutter-Behälter zuerst geöffnet und mit dem Messer Erdnussbutter entnommen werden muss, bevor etwas verstrichen werden kann.
+* **Verbesserungsvorschlag:** „Schraube den Deckel des Erdnussbutter-Behälters ab, tauche die Klinge des Buttermessers hinein und entnehme etwa einen Teelöffel Erdnussbutter. Verstreiche diese Erdnussbutter anschließend gleichmäßig auf der oberen Schnittfläche der ersten Brotscheibe.“
+
+#### Missverständnis 2: Unklare Objektbezeichnung & fehlende Ausführungsbeschreibung beim „Squeeze“ (02:12 – 02:23)
+* **Ursprüngliche Anweisung:** *„Open the jelly jar. Squeeze it onto the other piece of bread.“* (Öffne das Konfitürenglas. Drücke es auf die andere Brotscheibe.)
+* **Unerwartete Ausführung:** Da es sich tatsächlich um eine Konfitüre-Quetschflasche handelt, drückt der Vater die geöffnete Flasche lediglich leicht auf der zweiten Brotscheibe zusammen – ohne dass Konfitüre auf dem Brot landet – und legt anschließend die erste Brotscheibe oben auf die Flasche drauf, sodass die gesamte Plastikflasche zwischen den beiden Brotscheiben liegt.
+* **Fehlende Information / Stillschweigende Annahme:** 
+  * **Unklare Terminologie:** Der Behälter wurde fälschlicherweise als Glas (*„jar“*) statt als Quetschflasche (*„squeeze bottle“*) bezeichnet.
+  * **Fehlende Handlungs- & Nachbedingung:** Das Kind setzte stillschweigend voraus, dass die Flasche kopfüber über das Brot gehalten wird, bis Konfitüre auf das Brot austritt, und die Flasche danach wieder weggestellt wird. In der Anweisung fehlten sowohl das Heraustreten der Konfitüre als Ergebnis als auch der Hinweis, die Flasche anschließend zu entfernen.
+* **Verbesserungsvorschlag:** „Klappe den Deckel der Konfitüre-Quetschflasche auf. Halte die Flasche mit der Öffnung nach unten mittig über die obere Schnittfläche der zweiten Brotscheibe und drücke sie zusammen, bis etwa ein Teelöffel Konfitüre auf dem Brot liegt. Stelle die Flasche danach wieder auf den Tisch.“
+
+#### Missverständnis 3: Fehlende Entnahme aus dem Plastikbehälter & mehrdeutiges „it“ (02:35 – 02:50)
+* **Ursprüngliche Anweisung:** *„Put the knife in the PB. […] Take the butter knife with the peanut butter on it, wipe it all over the piece of bread that's blank.“* (Steck das Messer in die Erdnussbutter. Nimm das Buttermesser mit der Erdnussbutter daran und wische es über die ganze unbestrichene Brotscheibe.)
+* **Unerwartete Ausführung:** Da nie gesagt wurde, dass das Messer wieder aus dem Erdnussbutter-Plastikbehälter herausgezogen werden soll, lässt der Vater das Messer im Behälter stecken. Als er das Messer hochheben will, dreht er den gesamten Plastikbehälter mit um, sodass der Behälter kopfüber auf dem Messer steht, und reibt anschließend diesen umgedrehten Plastikbehälter über die leere Brotscheibe.
+* **Fehlende Information / Stillschweigende Annahme:** 
+  * **Fehlender Teilschritt (Zustandsübergang):** Das Kind setzte stillschweigend voraus, dass das Messer nach dem Eintauchen wieder einzeln aus dem Plastikbehälter herausgezogen wird, bevor man es auf dem Brot anwendet.
+  * **Unklare Referenz („it“):** *„Wipe it“* wurde nicht eindeutig auf die Erdnussbutter (oder die Klinge) bezogen, sondern auf die gesamte Kombination aus Messer und umgedrehtem Behälter.
+* **Verbesserungsvorschlag:** „Ziehe das Buttermesser mit der daran haftenden Erdnussbutter einzeln aus dem Erdnussbutter-Plastikbehälter heraus, sodass der Behälter aufrecht auf dem Tisch stehen bleibt. Verstreiche anschließend die Erdnussbutter von der Messerklinge gleichmäßig auf der oberen Schnittfläche der noch unbestrichenen Brotscheibe.“  
 
 ## 2. Transfer zum Study Buddy  
 #### Ausgewählte Anforderung  
@@ -38,7 +59,7 @@ Ein Team könnte zum Beispiel allen Studierenden jeden Morgen eine E-Mail mit �
 7. Erinnerungen werden automatisch versendet, ohne dass jemand sie manuell auslösen muss. *(klärt: Was heißt „versenden können“?)*
 
 #### Kurzer Check nach INVEST
-- **Independent** Die Story ist weitgehend eigenständig, braucht aber die Fristdaten aus der Übersicht (SR-011).
+- **Independent:** Die Story ist weitgehend eigenständig, braucht aber die Fristdaten aus der Übersicht (SR-011).
 - **Negotiable:** Die Zielwerte (72 h / 24 h) sind Beispielwerte und noch mit den Studierenden abzustimmen.
 - **Estimable:** Durch die Akzeptanzkriterien ist der Umfang klar genug, um den Aufwand zu schätzen.
 - **Valuable:** Studierende versäumen weniger Abgaben.
