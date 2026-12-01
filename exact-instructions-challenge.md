@@ -17,7 +17,7 @@
   * **Fehlende Handlungs- & Nachbedingung:** Das Kind setzte stillschweigend voraus, dass die Flasche kopfüber über das Brot gehalten wird, bis Konfitüre auf das Brot austritt, und die Flasche danach wieder weggestellt wird. In der Anweisung fehlten sowohl das Heraustreten der Konfitüre als Ergebnis als auch der Hinweis, die Flasche anschließend zu entfernen.
 * **Verbesserungsvorschlag:** „Klappe den Deckel der Konfitüre-Quetschflasche auf. Halte die Flasche mit der Öffnung nach unten mittig über die obere Schnittfläche der zweiten Brotscheibe und drücke sie zusammen, bis etwa ein Teelöffel Konfitüre auf dem Brot liegt. Stelle die Flasche danach wieder auf den Tisch.“
 
-#### Missverständnis 3: Fehlende Entnahme aus dem Plastikbehälter & mehrdeutiges „it“ (02:35 – 02:50)
+#### Missverständnis 3: Fehlende Entnahme aus dem Plastikbehälter & mehrdeutiges „it“ (02:42 – 02:54)
 * **Ursprüngliche Anweisung:** *„Put the knife in the PB. […] Take the butter knife with the peanut butter on it, wipe it all over the piece of bread that's blank.“* (Steck das Messer in die Erdnussbutter. Nimm das Buttermesser mit der Erdnussbutter daran und wische es über die ganze unbestrichene Brotscheibe.)
 * **Unerwartete Ausführung:** Da nie gesagt wurde, dass das Messer wieder aus dem Erdnussbutter-Plastikbehälter herausgezogen werden soll, lässt der Vater das Messer im Behälter stecken. Als er das Messer hochheben will, dreht er den gesamten Plastikbehälter mit um, sodass der Behälter kopfüber auf dem Messer steht, und reibt anschließend diesen umgedrehten Plastikbehälter über die leere Brotscheibe.
 * **Fehlende Information / Stillschweigende Annahme:** 
