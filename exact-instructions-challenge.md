@@ -2,7 +2,7 @@
 ## 1. Drei Missverständnisse aus dem Video  
 
 #### Missverständnis 1: Mehrdeutiger Pronomenbezug („it“) & fehlender Zwischenschritt (00:50 – 01:06)
-* **Ursprüngliche Anweisung:** *„Take one piece of bread, spread it around with the butter knife.“* (Nimm ein Buttermesser und etwas Erdnussbutter. Nimm eine Scheibe Brot und verteile es/sie mit dem Buttermesser.)
+* **Ursprüngliche Anweisung:** *„Take one piece of bread, spread it around with the butter knife.“* (Nimm eine Scheibe Brot und verteile es/sie mit dem Buttermesser.)
 * **Unerwartete Ausführung:** Der Vater bezieht das Pronomen „it“ nicht auf die Erdnussbutter, sondern auf die Brotscheibe selbst – und schiebt diese mit der Messerklinge auf der Arbeitsfläche hin und her.
 * **Fehlende Information / Stillschweigende Annahme:** 
   * **Mehrdeutige Referenz („it“):** Grammatikalisch bezog sich „it“ auf das zuletzt genannte Objekt (*„one piece of bread“*) statt auf die Erdnussbutter.
